@@ -43,11 +43,19 @@
             <artifactId>spring-boot-starter-data-jpa</artifactId>
         </dependency>
 
+
+       <dependency>
+    <groupId>com.oracle.database.jdbc</groupId>
+    <artifactId>ojdbc11</artifactId>
+    <scope>runtime</scope>
+</dependency>
+
         <!-- Oracle JDBC Driver -->
         <dependency>
             <groupId>com.oracle.database.jdbc</groupId>
             <artifactId>ojdbc11</artifactId>
         </dependency>
+
 
         <!-- Validation -->
         <dependency>
